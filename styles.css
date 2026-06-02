@@ -1,1 +1,31 @@
-/*  your css code here. If applicable */
+*{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+    }
+
+    body{
+      font-family: Arial, Helvetica, sans-serif;
+      background:url("https://images.unsplash.com/photo-1506744038136-46273834b3fb?q=80&w=1200&auto=format&fit=crop") no-repeat center center/cover;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:flex-start;
+      padding-top:20px;
+    }
+
+    .container{
+      width:60%;
+      background:rgba(255,255,255,0.85);
+    }
+
+    #band{
+      list-style:square;
+    }
+
+    #band li{
+      padding:35px 40px;
+      border-bottom:1px solid #d8d8d8;
+      font-size:22px;
+      margin-left:40px;
+    }
