@@ -1,4 +1,4 @@
- const bands = [
+const bands = [
       'The Plot in You',
       'The Devil Wears Prada',
       'Pierce the Veil',
@@ -14,11 +14,11 @@
       'An Old Dog'
     ];
 
-    function strip(bandName){
+    function strip(bandName) {
       return bandName.replace(/^(a |an |the )/i, '').trim();
     }
 
-    const sortedBands = bands.sort((a,b)=>
+    const sortedBands = bands.sort((a, b) =>
       strip(a).localeCompare(strip(b))
     );
 
