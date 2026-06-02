@@ -18,9 +18,14 @@ const bands = [
       return bandName.replace(/^(a |an |the )/i, '').trim();
     }
 
-    const sortedBands = bands.sort((a, b) =>
-      strip(a).localeCompare(strip(b))
-    );
+    const sortedBands = bands.sort((a, b) => {
+      return strip(a).localeCompare(strip(b));
+    });
 
-    document.getElementById('band').innerHTML =
-      sortedBands.map(band => `<li>${band}</li>`).join('');
+    const bandList = document.getElementById('band');
+
+    sortedBands.forEach(band => {
+      const li = document.createElement('li');
+      li.textContent = band;
+      bandList.appendChild(li);
+    });
